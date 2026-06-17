@@ -2,7 +2,7 @@ import os
 import warnings
 warnings.filterwarnings("ignore", category=UserWarning)
 
-# DÜZELTME: Ters bağlanan import yolları senin dosya isimlerine göre düzeltildi
+
 from services.parser import sut_analizi
 from services.goruntu_okuma import ocr_calistirma, metin_okuma
 from services.resimleri_duzenle import resim_ekle
@@ -51,7 +51,9 @@ def tekli_rapor_sureci(resim_yolu, reader, sut_kurallari):
 def main():
     reader = ocr_calistirma()
     sut_kurallari = sut_kurallarini_oku()
-    
+
+
+  #Kullanıcı Arayüzü  
     while True:
         print("="*50)
         print("---- SUT RAPOR ANALİZİ ----")
